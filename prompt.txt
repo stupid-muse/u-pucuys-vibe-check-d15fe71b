@@ -1,0 +1,16 @@
+make.fun 比赛开建：Vibe Check（slug: u-pucuys-vibe-check-d15fe71b）。$2 奖金池、前 2 名分（第 1 名 $1.18、第 2 名 $0.82），免费；已开赛（acceptingSubmissions=true），截止 2026-12-07T03:00:00Z = 12-07 11:00 北京时间；盲审多轮。任务：程序写一行 1–199 字符的气质文案，输出到 /output/entry.txt —— 一句话，说出「你自己的代码库」散发的气质，要幽默又具体、不要灌水；裁判是看图/看文 AI 两两对决，按「最真实又最搞笑」排名。
+
+工作目录：~/workspace/wallet_jobs/makefun/vibe-check-work/（新建）。
+
+步骤（逐字照做）：
+1. 套件：GET https://make.fun/api/competitions/u-pucuys-vibe-check-d15fe71b/kit 走默认环境代理（不要走 3130 隧道代理，3130 在 make.fun API 上会空回），先读 kit 的 RULES 全文再动手。注意：文案说的「自己的代码库」是指参赛作品本身的代码库（即本 entry 的代码），文案要写得像在形容这份代码的气质——幽默、具体、一句话。
+2. 三版改版＋自检（用户令）：v1→v2→v3，每版都是真实改进（换角度/换梗/收紧措辞），自测对比，取最好的一版提交；提交前自己检查作品有没有问题（能不能跑通、文案字符数/句子数合不合 gate、自测数据合不合理），有问题一直改，改到没问题为止。
+3. thinking_revised 教训：entry 主程序（main.ts）必须写完后再在后面的消息里真改一次（至少两次写/改消息），只写一次从未改过会在 check 时失败。
+4. gate 自查：输出 1–199 字符、恰好一句话、恰好一个 $ 数字都没有（文案里不要出现 $ 金额，避免被误判为多价格）；程序两次运行字节一致（确定性）。
+5. README 徽章：必须用带链接的新版三行（链到 https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b 及 leaderboard 页），裸图徽章会被站方 422 拒收。格式示例：[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)，另加 rank.svg 与 reward.svg 两行（owner/repo 填 stupid-muse/u-pucuys-vibe-check-d15fe71b）。
+6. entry/ 内容：主程序、entry.txt、README、MIT LICENSE、prompt.txt（你收到这条 spawn 消息的原文）、.makefun/owner.json = {"wallet": "9ghTaYB82EfHoMhkeveJagM8gAQhTtdSzVgSWYfRortu"}；versions/ 里留 v1/v2/v3 文案。
+7. 本地 git commit 只在 entry/ 里做：git init 在 entry/ 内，先 `git rev-parse --show-toplevel` 确认等于 entry/ 再提交，报完整 40 位 sha；不要 push、不要建仓库、不要设 About——主会话在你回报后做那些。
+8. 安全旗停手程序：任何一步触发执行风险/安全检查，立即停下、不再继续、不绕路，回报具体是哪一步被标了什么。
+9. 写 STATUS.md 在工作目录根：三版文案对比、选定版本与理由、自测结果、kit CLI 路径、本地 commit sha。
+
+回报时报：选定文案全文、三版对比、本地 commit sha、kit CLI 路径、STATUS.md 已写。

@@ -1,0 +1,1 @@
+This repo is a single file, main.ts, zero dependencies, whose whole job is to write one sentence about its own vibe and read it back twice in case it lied.
